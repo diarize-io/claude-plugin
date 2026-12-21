@@ -1,0 +1,27 @@
+{
+  "name": "diarize",
+  "version": "1.0.0",
+  "description": "Transcribe YouTube, X, Instagram and TikTok videos, or your own audio and video files, with speaker labels. Ask who said what and get quotes with timestamps.",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "ABHI Tech Inc",
+    "email": "support@diarize.io",
+    "url": "https://diarize.io"
+  },
+  "homepage": "https://diarize.io/docs/mcp",
+  "privacyPolicyUrl": "https://diarize.io/privacy",
+  "license": "MIT",
+  "keywords": [
+    "transcribe",
+    "transcription",
+    "transcript",
+    "speaker-labels",
+    "diarization",
+    "speech-to-text",
+    "youtube",
+    "podcast",
+    "interview",
+    "audio",
+    "video"
+  ]
+}

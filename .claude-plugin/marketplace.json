@@ -1,0 +1,19 @@
+{
+  "name": "diarize",
+  "owner": {
+    "name": "ABHI Tech Inc",
+    "email": "support@diarize.io"
+  },
+  "metadata": {
+    "description": "The Diarize plugin: speaker-labeled transcripts of videos and audio files."
+  },
+  "plugins": [
+    {
+      "name": "diarize",
+      "source": "./",
+      "description": "Transcribe videos and audio files with speaker labels, and ask who said what.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
