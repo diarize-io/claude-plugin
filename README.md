@@ -1,6 +1,6 @@
 # Diarize for Claude
 
-Transcribe your own audio and video recordings with speaker labels: interviews, meetings, podcasts and lectures. Ask Claude who said what and get exact quotes with timestamps. Public video links from YouTube, X, Instagram and TikTok work too.
+Transcribe your own audio and video recordings with speaker labels: interviews, meetings, podcasts and lectures. Ask Claude who said what and get exact quotes with timestamps. Supported public media links work too.
 
 ## Install
 
@@ -15,8 +15,8 @@ The first time Claude uses Diarize, a browser opens on diarize.io. Sign in or cr
 
 ## What it can do
 
-- Transcribe a public video link with speaker labels.
 - Transcribe a local audio or video file (up to 5 GiB and 3 hours) through a private upload link.
+- Transcribe a supported public media link with speaker labels.
 - Read finished transcripts, check progress and show remaining minutes.
 - Give a link to buy more minutes. The plugin never charges you itself.
 
@@ -24,6 +24,6 @@ The plugin connects to the Diarize MCP server at `https://diarize.io/mcp`. Read 
 
 ## Data it sends
 
-The plugin runs no code on your machine. Claude sends Diarize only what a tool needs: the video links you ask it to transcribe, job IDs, and, through the private upload link, the files you choose to upload. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
+The plugin runs no code on your machine. Claude sends Diarize only what a tool needs: the files you choose to upload through the private upload link, the media links you ask it to transcribe, and job IDs. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
 
 To disconnect, open https://diarize.io/connect/chatgpt and remove the connection. Your account and transcripts stay.
