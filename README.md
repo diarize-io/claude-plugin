@@ -1,6 +1,6 @@
 # Diarize for Claude
 
-Transcribe YouTube, X, Instagram and TikTok videos, or your own audio and video files, with speaker labels. Ask Claude who said what and get exact quotes with timestamps.
+Transcribe your own audio and video recordings with speaker labels: interviews, meetings, podcasts and lectures. Ask Claude who said what and get exact quotes with timestamps. Public video links from YouTube, X, Instagram and TikTok work too.
 
 ## Install
 
