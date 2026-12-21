@@ -2,6 +2,8 @@
 
 Transcribe your own audio and video recordings with speaker labels: interviews, meetings, podcasts and lectures. Ask Claude who said what and get exact quotes with timestamps. Supported public media links work too.
 
+Diarize does not join calls or record anyone. It transcribes recordings you already have and does not notify the people in them, so get their consent before you record or upload.
+
 ## Install
 
 In Claude Code:
@@ -24,6 +26,6 @@ The plugin connects to the Diarize MCP server at `https://diarize.io/mcp`. Read 
 
 ## Data it sends
 
-The plugin runs no code on your machine. Claude sends Diarize only what a tool needs: the files you choose to upload through the private upload link, the media links you ask it to transcribe, and job IDs. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
+The plugin runs nothing that the server sends. To upload a file from a shell, Claude runs the upload command written in this plugin, for a file you name. Claude sends Diarize only what a tool needs: the files you choose to upload through the private upload link, the media links you ask it to transcribe, and job IDs. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
 
 To disconnect, open https://diarize.io/connect/chatgpt and remove the connection. Your account and transcripts stay.

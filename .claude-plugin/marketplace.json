@@ -12,7 +12,7 @@
       "name": "diarize",
       "source": "./",
       "description": "Transcribe your audio and video files with speaker labels, and ask who said what.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity"
     }
   ]
