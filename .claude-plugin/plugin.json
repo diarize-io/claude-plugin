@@ -1,6 +1,6 @@
 {
   "name": "diarize",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Transcribe your own audio and video recordings with speaker labels: interviews, meetings, podcasts and lectures. Ask who said what and get quotes with timestamps. Supported public media links work too. Diarize does not join calls or record anyone; get consent from the people in a recording before you upload it.",
   "icon": "./.claude-plugin/icon.png",
   "author": {

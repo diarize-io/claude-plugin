@@ -6,12 +6,7 @@ Diarize does not join calls or record anyone. It transcribes recordings you alre
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add diarize-io/claude-plugin
-/plugin install diarize@diarize
-```
+Install Diarize from the plugin directory in Claude.
 
 The first time Claude uses Diarize, a browser opens on diarize.io. Sign in or create an account, then approve access. New accounts get 180 free minutes, up to 60 a day. No credit card is needed.
 
@@ -26,6 +21,6 @@ The plugin connects to the Diarize MCP server at `https://diarize.io/mcp`. Read 
 
 ## Data it sends
 
-The plugin runs nothing that the server sends. To upload a file from a shell, Claude runs the upload command written in this plugin, for a file you name. Claude sends Diarize only what a tool needs: the files you choose to upload through the private upload link, the media links you ask it to transcribe, and job IDs. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
+The plugin runs no commands on your computer. You upload a file yourself, on a private upload page in your browser. Claude sends Diarize only what a tool needs: the files you choose to upload through the private upload link, the media links you ask it to transcribe, and job IDs. Transcripts are kept in your Diarize account. The privacy policy at https://diarize.io/privacy says how Diarize handles your data.
 
 To disconnect, open https://diarize.io/connect/chatgpt and remove the connection. Your account and transcripts stay.
